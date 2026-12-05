@@ -1,0 +1,25 @@
+
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+.weather-card {
+    border: none;
+    border-radius: 15px;
+}
+
+#weatherIcon {
+    width: 90px;
+}
+
+#temperature {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+#map {
+    height: 250px;
+    width: 100%;
+    border-radius: 10px;
+}
